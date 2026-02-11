@@ -1,0 +1,59 @@
+/* ========================= */
+/* MOVIE INFO */
+/* ========================= */
+
+.info {
+  h1 {
+    margin-bottom: 1rem;
+  }
+}
+
+.details {
+  list-style: none;
+
+  li {
+    margin-bottom: 0.7rem;
+
+    p {
+      color: var(--text-primary);
+    }
+  }
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 48rem) {
+  .info {
+    h1 {
+      font-size: 1.75rem;
+    }
+  }
+
+  .details {
+    li {
+      p {
+        font-size: 1rem;
+      }
+    }
+  }
+}
+
+@media (max-width: 30rem) {
+  .info {
+    h1 {
+      font-size: 1.5rem;
+    }
+  }
+
+  .details {
+    li {
+      margin-bottom: 0.5rem;
+
+      p {
+        font-size: 0.875rem;
+      }
+    }
+  }
+}

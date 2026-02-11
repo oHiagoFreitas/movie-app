@@ -1,0 +1,138 @@
+/* ========================= */
+/* INPUT + DROPDOWN */
+/* ========================= */
+
+.language-switcher {
+  position: fixed;
+  top: 2rem;
+  right: 6rem;
+  z-index: 1000;
+}
+
+.language-toggle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 0.125rem solid var(--border-color);
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.language-toggle:hover {
+  transform: scale(1.05) rotate(15deg);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.language-dropdown {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  background-color: var(--bg-secondary);
+  border: 0.125rem solid var(--border-color);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  min-width: 10rem;
+  animation: dropdownFadeIn 0.3s ease-out;
+}
+
+.language-dropdown button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  background-color: transparent;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: var(--ff);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all 0.2s ease;
+}
+
+.language-dropdown button:hover {
+  background-color: var(--dropdown-hover);
+  color: white;
+  border-radius: 0;
+}
+
+.language-dropdown button.active {
+  background-color: var(--green);
+  color: white;
+  border-radius: 0;
+}
+
+/* Animação do dropdown */
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================= */
+/* RESPONSIVE
+/* ========================= */
+
+/* Tablets */
+@media (max-width: 48rem) {
+  .language-switcher {
+    right: 4rem;
+    top: 1.5rem;
+  }
+
+  .language-toggle {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.2rem;
+  }
+
+  .language-dropdown {
+    min-width: 8rem;
+  }
+
+  .language-dropdown button {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.8125rem;
+    gap: 0.75rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 30rem) {
+  .language-switcher {
+    right: 3rem;
+    top: 1rem;
+  }
+
+  .language-toggle {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1rem;
+  }
+
+  .language-dropdown {
+    min-width: 7rem;
+    right: -1rem; /* Ajusta para não sair da tela */
+  }
+
+  .language-dropdown button {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+    gap: 0.5rem;
+  }
+}

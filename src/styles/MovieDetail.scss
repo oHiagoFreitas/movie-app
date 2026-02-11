@@ -1,0 +1,108 @@
+/* ========================= */
+/* MOVIE DETAIL PAGE */
+/* ========================= */
+
+.movie-detail {
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: "Poppins", sans-serif;
+  animation: fadeInPage 1s ease-in-out;
+
+  .top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    animation: slideInContent 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+}
+
+/* ========================= */
+/* ANIMAÇÕES */
+/* ========================= */
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInContent {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 48rem) {
+  .movie-detail {
+    margin: 1rem auto;
+    padding: 1rem;
+
+    .top-section {
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .info {
+      width: 100%;
+
+      h1 {
+        text-align: center;
+        font-size: 1.75rem;
+      }
+    }
+
+    .details {
+      text-align: center;
+
+      li {
+        p {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 30rem) {
+  .movie-detail {
+    margin: 0.5rem auto;
+    padding: 0.5rem;
+
+    .top-section {
+      gap: 1.5rem;
+    }
+
+    .info {
+      h1 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+      }
+    }
+
+    .details {
+      li {
+        margin-bottom: 0.5rem;
+
+        p {
+          font-size: 0.875rem;
+        }
+      }
+    }
+  }
+}

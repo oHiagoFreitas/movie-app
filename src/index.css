@@ -1,0 +1,12 @@
+@import url(./styles/global.scss);
+@import url(./styles/utility.scss);
+@import url(./styles/MovieDetail.scss);
+@import url(./styles/Home.scss);
+@import url(./styles/Header.scss);
+@import url(./styles/Button.scss);
+@import url(./styles/MovieRating.scss);
+@import url(./styles/MovieInfo.scss);
+@import url(./styles/MoviePoster.scss);
+@import url(./styles/theme-toggle.scss);
+@import url(./styles/Footer.scss);
+@import url(./styles/LanguageSwitcher.scss);

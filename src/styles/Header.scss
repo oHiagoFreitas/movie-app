@@ -1,0 +1,94 @@
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header {
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .logo-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+
+      &:hover {
+        img {
+          animation: imgGrowRotate 0.6s forwards;
+        }
+
+        h2 {
+          animation: textGrowRight 0.6s forwards;
+        }
+      }
+    }
+
+    img {
+      width: 3.1875rem;
+      height: 3.1875rem;
+    }
+
+    h2 {
+      transition: transform 0.6s ease-in-out, opacity 0.3s ease-in-out;
+    }
+  }
+}
+
+
+/* ========================= */
+/* ANIMAÇÕES */
+/* ========================= */
+
+@keyframes imgGrowRotate {
+  from {
+    transform: scale(1) rotate(0deg);
+  }
+  to {
+    transform: scale(1.3) rotate(360deg);
+  }
+}
+
+@keyframes textGrowRight {
+  from {
+    transform: scale(1) translateX(0);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.15) translateX(1rem);
+    opacity: 1;
+  }
+}
+
+/* ========================= */
+/* RESPONSIVE - HEADER */
+/* ========================= */
+
+@media (max-width: 48rem) {
+  header nav {
+    gap: 0.3rem;
+
+    img {
+      width: 2.5rem;
+      height: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+  }
+}
+
+@media (max-width: 30rem) {
+  header nav {
+    img {
+      width: 2rem;
+      height: 2rem;
+    }
+
+    h2 {
+      font-size: 1.125rem;
+    }
+  }
+}

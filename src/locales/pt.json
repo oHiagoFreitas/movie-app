@@ -1,0 +1,31 @@
+{
+  "header": {
+    "title": "Movie APP"
+  },
+  "home": {
+    "title": "Que filme procura?",
+    "searchPlaceholder": "Introduza o nome do filme",
+    "emptyState": "Pesquise um filme para começar.",
+    "loading": "Carregando...",
+    "notFound": "Nenhum resultado encontrado.",
+    "errors": {
+      "maxLength": "Máximo de 50 caracteres",
+      "specialChars": "Caracteres especiais não são permitidos",
+      "searchError": "Erro ao buscar filmes. Tente novamente."
+    }
+  },
+  "movieDetail": {
+    "backButton": "Voltar",
+    "year": "Ano",
+    "duration": "Duração",
+    "actors": "Atores",
+    "ratings": "Avaliações",
+    "noRatings": "Nenhuma avaliação disponível.",
+    "notFound": "Filme não encontrado.",
+    "loading": "Carregando..."
+  },
+  "footer": {
+    "terms": "Termos e Condições",
+    "cookies": "Política de Cookies"
+  }
+}

@@ -1,0 +1,167 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  -webkit-font-smoothing: antialiased;
+  -webkit-font-smoothing: grayscale;
+}
+
+/* ========================= */
+/* VARIÁVEIS */
+/* ========================= */
+
+$green: #3dac9c;
+$black: #212121;
+$gray: #9ca3af;
+$font-family: "Poppins", sans-serif;
+
+/* Light Theme */
+:root {
+  --green: #{$green};
+  --black: #{$black};
+  --gray: #{$gray};
+  --ff: #{$font-family};
+
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --text-primary: #212121;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+  --input-bg: #ffffff;
+  --dropdown-bg: #ffffff;
+  --dropdown-hover: #9ca3af;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  --green: #3dac9c;
+  --black: #ffffff;
+  --gray: #6b7280;
+
+  --bg-primary: #1f2937;
+  --bg-secondary: #111827;
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+  --border-color: #374151;
+  --input-bg: #374151;
+  --dropdown-bg: #374151;
+  --dropdown-hover: #4b5563;
+}
+
+/* ========================= */
+/* TIPOGRAFIA */
+/* ========================= */
+
+h1, h2, h3, p, .lead, .small {
+  font-family: var(--ff);
+  line-height: 110%;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 3rem;
+  color: var(--text-primary);
+}
+
+h2 {
+  font-weight: bold;
+  font-size: 2.25rem;
+  color: var(--green);
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.lead {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.small {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+p {
+  font-weight: 400;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+/* ========================= */
+/* LAYOUT */
+/* ========================= */
+
+body {
+  padding: 2.8125rem 5rem;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 20rem);
+  gap: 1rem;
+}
+
+.page-wrapper {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-wrapper,
+.movie-detail {
+  flex: 1;
+}
+
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media (max-width: 48rem) {
+  body {
+    padding: 1.5rem 2rem;
+  }
+
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.5rem; }
+  .lead { font-size: 1.25rem; }
+  p { font-size: 1rem; }
+
+}
+
+@media (max-width: 30rem) {
+  body {
+    padding: 1rem;
+  }
+
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; }
+  h3 { font-size: 1.125rem; }
+  .lead { font-size: 1rem; }
+  p { font-size: 0.875rem; }
+
+
+}
